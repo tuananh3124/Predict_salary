@@ -1,0 +1,15 @@
+# Dữ liệu
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/*.md
+
+# Mô hình
+models/*.pkl
+
+# Môi trường ảo & Cache
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
