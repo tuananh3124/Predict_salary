@@ -79,4 +79,4 @@ Dựa trên tập dữ liệu huấn luyện thực tế:
 ## 🌐 7. Demo Web
 Ứng dụng cung cấp giao diện chia làm 2 khu vực chính:
 * **Tab AI Dự đoán:** Nhập Quốc gia, Kinh nghiệm, Bằng cấp, Vị trí và Ngôn ngữ để nhận kết quả lương dự kiến tức thì.
-* **Tab Dashboard (OLAP):** Hiển thị các biểu đồ trực quan về phân bố lương theo quốc gia, quy mô công ty và thâm niên làm việc.
+* **Tab Dashboard (OLAP):** Hiển thị kết quả
